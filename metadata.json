@@ -1,0 +1,8 @@
+{
+  "name": "Creative Studio Landing Page",
+  "description": "A modern, professional landing page for a graphic designer and social media manager, featuring a portfolio, services, and an AI creative assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
